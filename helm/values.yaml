@@ -2,7 +2,7 @@ replicaCount: 1
 
 image:
   repository: "vijaykardak/gitaction-node"
-  tag: "edfab9407c4f8fbbc0c26404fed7c2becaf85786"
+  tag: "73c6474c80c66be0a123cc508f5e27dba01af0f4"
   pullPolicy: IfNotPresent
 
 service:
